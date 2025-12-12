@@ -1,0 +1,34 @@
+[
+    {
+        "username": "vote",
+        "category": "Birthday",
+        "date": "2025-12-11",
+        "description": "hjgu",
+        "start_time": "14:51",
+        "end_time": "15:51"
+    },
+    {
+        "username": "b",
+        "category": "Birthday",
+        "date": "2025-12-24",
+        "description": "Bea Camille's 45th birthday party. See you, there!",
+        "start_time": "00:00",
+        "end_time": "03:30"
+    },
+    {
+        "username": "bruz",
+        "category": "Anniversary",
+        "date": "2025-12-10",
+        "description": "hvgcgbjnj",
+        "start_time": "02:46",
+        "end_time": "13:46"
+    },
+    {
+        "username": "bruz",
+        "category": "Birthday",
+        "date": "2025-12-11",
+        "description": "njnnkmk",
+        "start_time": "09:48",
+        "end_time": "12:48"
+    }
+]
